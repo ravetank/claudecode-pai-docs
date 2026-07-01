@@ -1,0 +1,5 @@
+[book]
+authors = ["PAI System"]
+language = "en"
+src = "src"
+title = "Claude Code (PAI) Documentation"
